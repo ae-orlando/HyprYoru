@@ -20,7 +20,7 @@ hl.config({
         gaps_in = 5,
         gaps_out = 10,
 
-        border_size = 2,
+        border_size = 1,
 
         col = {
             active_border = colors.active_border,
@@ -38,7 +38,7 @@ hl.config({
     },
 
     decoration = {
-        rounding = 10,
+        rounding = 13,
         rounding_power = 3,
 
         shadow = {
@@ -50,11 +50,11 @@ hl.config({
 
         blur = {
             enabled = true,
-            size = 6,
-            passes = 1,
+            size = 8,
+            passes =1,
             noise = 0.008,
             contrast = 1.0,
-            brightness = 0.5,
+            brightness = 0.3,
             new_optimizations = true,
         },
     },
