@@ -16,7 +16,6 @@ alias ltt="eza -a --tree --level=3 --color=always --group-directories-first --ic
 # Editing
 alias v="nvim"
 alias vi="nvim"
-alias vim="nvim"
 
 # Terminal
 alias c="clear"
