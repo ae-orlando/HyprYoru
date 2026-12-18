@@ -100,3 +100,8 @@ output_path = "~/.config/bash/generated/colors.sh"
 input_path = "~/.config/matugen/templates/obsidian-colors.css"
 output_path = "~/.config/obsidian/matugen.css"
 post_hook = "~/.config/hypr/scripts/obsidian-theme.sh"
+
+[templates.vi]
+input_path = '~/.config/matugen/templates/vim.vim'
+output_path = '~/.config/vim/colors/matugen.vim'
+post_hook = 'pkill -USR1 -x vim || true'
