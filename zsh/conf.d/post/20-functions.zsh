@@ -79,14 +79,6 @@ bak() {
     return $result
 }
 
-#=================== CLEAR TERIMAL SCREEN AND SCROLLBACK ====
-# compensates kitty terminals clear behaviour as kitty lacks E3
-# so /usr/bin/clear only erases the visible screen (like Ctrl + L)
-cls() {
-    command clear "$@"
-    (( $# == 0 )) && printf '\e[3j'
-}
-
 # ================= NOTES ===========================
 # Create an inbox note from a title and open it in the editor.
 note() {
