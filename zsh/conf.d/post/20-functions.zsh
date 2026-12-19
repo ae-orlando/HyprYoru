@@ -37,7 +37,7 @@ fonts() {
     if [[ $# -eq 0 ]]; then
         fc-list : family | sort -u
     else
-        fc-list | grep -i "$*"
+        fc-list : family | sort -u | grep -i "$*"
     fi
 }
 
