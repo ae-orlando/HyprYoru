@@ -5,48 +5,43 @@ if exists('syntax_on')
   syntax reset
 endif
 let g:colors_name = 'matugen'
-highlight MatchParen guifg={{colors.tertiary.default.hex}} guibg=NONE gui=bold cterm=bold ctermbg=NONE
 
-{
-  "surface": "{{colors.surface.default.hex}}",
-  "surface_low": "{{colors.surface_container_low.default.hex}}",
-  "surface_container": "{{colors.surface_container.default.hex}}",
-  "surface_high": "{{colors.surface_container_high.default.hex}}",
-  "surface_highest": "{{colors.surface_container_highest.default.hex}}",
+highlight Normal       guifg={{colors.on_surface.default.hex}} guibg={{colors.surface.default.hex}}
+highlight NonText      guifg={{colors.outline.default.hex}}
+highlight SpecialKey   guifg={{colors.outline.default.hex}}
+highlight LineNr       guifg={{colors.outline.default.hex}} guibg=NONE
+highlight CursorLineNr guifg={{colors.primary.default.hex}} guibg=NONE gui=bold
+highlight CursorLine   guibg={{colors.surface_container.default.hex}} gui=NONE
+highlight Visual       guibg={{colors.secondary_container.default.hex}}
+highlight Search       guifg={{colors.on_tertiary_container.default.hex}} guibg={{colors.tertiary_container.default.hex}}
+highlight IncSearch    guifg={{colors.on_primary.default.hex}} guibg={{colors.primary.default.hex}}
+highlight MatchParen   guifg={{colors.tertiary.default.hex}} guibg=NONE gui=bold cterm=bold ctermbg=NONE
+highlight StatusLine   guifg={{colors.on_surface.default.hex}} guibg={{colors.surface_container_high.default.hex}} gui=NONE
+highlight StatusLineNC guifg={{colors.on_surface_variant.default.hex}} guibg={{colors.surface_container.default.hex}} gui=NONE
+highlight VertSplit    guifg={{colors.outline_variant.default.hex}} guibg=NONE gui=NONE
+highlight Pmenu        guifg={{colors.on_surface.default.hex}} guibg={{colors.surface_container_high.default.hex}}
+highlight PmenuSel     guifg={{colors.on_primary_container.default.hex}} guibg={{colors.primary_container.default.hex}}
+highlight Folded       guifg={{colors.on_surface_variant.default.hex}} guibg={{colors.surface_container.default.hex}}
+highlight Directory    guifg={{colors.primary.default.hex}}
+highlight Title        guifg={{colors.primary.default.hex}} gui=bold
 
-  "on_surface": "{{colors.on_surface.default.hex}}",
-  "on_surface_variant": "{{colors.on_surface_variant.default.hex}}",
-  "outline": "{{colors.outline.default.hex}}",
-  "outline_variant": "{{colors.outline_variant.default.hex}}",
+" Syntax: styling lives here, in the scheme
+highlight Comment    guifg={{colors.on_surface_variant.default.hex}} gui=italic
+highlight Constant   guifg={{colors.tertiary.default.hex}}
+highlight String     guifg={{colors.secondary.default.hex}}
+highlight Identifier guifg={{colors.on_surface.default.hex}} gui=NONE
+highlight Function   guifg={{colors.primary.default.hex}}
+highlight Statement  guifg={{colors.primary.default.hex}} gui=bold
+highlight PreProc    guifg={{colors.tertiary.default.hex}}
+highlight Type       guifg={{colors.secondary.default.hex}} gui=bold
+highlight Special    guifg={{colors.tertiary.default.hex}}
+highlight Todo       guifg={{colors.tertiary.default.hex}} guibg=NONE gui=bold,italic
+highlight Error      guifg={{colors.on_error.default.hex}} guibg={{colors.error.default.hex}}
+highlight ErrorMsg   guifg={{colors.error.default.hex}} guibg=NONE gui=bold
+highlight WarningMsg guifg={{colors.tertiary.default.hex}}
+highlight SpellBad   guisp={{colors.error.default.hex}} gui=undercurl
 
-  "primary": "{{colors.primary.default.hex}}",
-  "on_primary": "{{colors.on_primary.default.hex}}",
-  "primary_container": "{{colors.primary_container.default.hex}}",
-  "on_primary_container": "{{colors.on_primary_container.default.hex}}",
-  "primary_fixed_dim": "{{colors.primary_fixed_dim.default.hex}}",
-  "inverse_primary": "{{colors.inverse_primary.default.hex}}",
-
-  "secondary": "{{colors.secondary.default.hex}}",
-  "secondary_container": "{{colors.secondary_container.default.hex}}",
-  "on_secondary_container": "{{colors.on_secondary_container.default.hex}}",
-  "secondary_fixed_dim": "{{colors.secondary_fixed_dim.default.hex}}",
-
-  "tertiary": "{{colors.tertiary.default.hex}}",
-  "tertiary_container": "{{colors.tertiary_container.default.hex}}",
-  "tertiary_fixed_dim": "{{colors.tertiary_fixed_dim.default.hex}}",
-
-  "error": "{{colors.error.default.hex}}",
-  "error_container": "{{colors.error_container.default.hex}}",
-
-  "selection_bg": "{{colors.primary.default.hex}}33",
-  "word_highlight": "{{colors.secondary.default.hex}}33",
-  "word_highlight_strong": "{{colors.tertiary.default.hex}}33",
-
-  "cursor_block": "{{colors.primary.default.hex}}",
-  "cursor_beam": "{{colors.tertiary.default.hex}}",
-  "cursor_underline": "{{colors.secondary.default.hex}}",
-
-  "git_added": "{{colors.primary.default.hex}}",
-  "git_modified": "{{colors.secondary.default.hex}}",
-  "git_deleted": "{{colors.error.default.hex}}"
-}
+highlight DiffAdd    guibg={{colors.secondary_container.default.hex}}
+highlight DiffChange guibg={{colors.surface_container_high.default.hex}}
+highlight DiffDelete guifg={{colors.on_error_container.default.hex}} guibg={{colors.error_container.default.hex}}
+highlight DiffText   guibg={{colors.tertiary_container.default.hex}} gui=bold
