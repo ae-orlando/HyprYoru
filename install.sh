@@ -1057,9 +1057,9 @@ apply_defaults() {
         set_gtk_preference gtk-theme "$gtk_theme"
         set_gtk_preference color-scheme "$color_scheme"
         set_gtk_preference font-name 'Adwaita Sans Medium 11'
+        set_gtk_preference cursor-theme yoru_cursor_theme
         if [[ "$NO_AUR" -eq 0 ]]; then
             set_gtk_preference icon-theme kora-pgrey
-            set_gtk_preference cursor-theme Bibata-Modern-Classic
         fi
     else
         warn 'gsettings unavailable; GTK preferences were not applied.'
