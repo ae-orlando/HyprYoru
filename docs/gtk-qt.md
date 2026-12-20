@@ -1,7 +1,7 @@
 # GTK and Qt
 
 GTK switches between `adw-gtk3-dark` and `adw-gtk3` with the Matugen mode.
-Icons remain `kora-pgrey`, cursor `Bibata-Modern-Classic 24`, font `Adwaita Sans Medium 11`.
+Icons remain `kora-pgrey`, cursor `yoru_cursor_theme 24`, font `Adwaita Sans Medium 11`.
 
 ## Files
 
@@ -13,8 +13,9 @@ Icons remain `kora-pgrey`, cursor `Bibata-Modern-Classic 24`, font `Adwaita Sans
 | `gtk-setting/gtk-3.0/bookmarks`    | Gitignored file-manager bookmarks        |
 | `gtk-setting/gtk-4.0/settings.ini` | GTK4 theme/icon/cursor/font              |
 | `gtk-setting/gtk-4.0/colors.css`   | Generated palette (matugen)              |
-| `gtk-setting/gtk-4.0/gtk.css`      | Light adw-gtk3 widgets + Matugen overlay  |
-| `gtk-setting/gtk-4.0/gtk-dark.css` | Dark adw-gtk3 widgets + Matugen overlay   |
+| `gtk-setting/gtk-4.0/gtk.css`      | Light adw-gtk3 widgets + Matugen overlay |
+| cursors/yoru_cursor_theme          | Vendored XCursor + HyprCursor theme      |
+| `gtk-setting/gtk-4.0/gtk-dark.css` | Dark adw-gtk3 widgets + Matugen overlay  |
 | `qt6ct/qt6ct.conf`                 | Fusion style + `colors/matugen.conf`     |
 | `qt6ct/colors/matugen.conf`        | Generated palette (matugen)              |
 | `qt6ct/qss/`                       | Empty stylesheet dir                     |
@@ -31,10 +32,13 @@ For example, dark mode uses:
 gsettings set org.gnome.desktop.interface gtk-theme 'adw-gtk3-dark'
 gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 gsettings set org.gnome.desktop.interface icon-theme 'kora-pgrey'
-gsettings set org.gnome.desktop.interface cursor-theme 'Bibata-Modern-Classic'
+gsettings set org.gnome.desktop.interface cursor-theme 'yoru_cursor_theme'
 gsettings set org.gnome.desktop.interface font-name 'Adwaita Sans Medium 11'
 ```
 
-Hyprland also sets `QT_QPA_PLATFORMTHEME=qt6ct`, `XCURSOR_THEME`, `XCURSOR_SIZE=24` in `hyprland/modules/env.lua`.
-Qt6CT maps active, inactive and disabled widget states to different Material
-roles; it no longer mixes fixed whites/grays with light-mode surfaces.
+Hyprland also sets `QT_QPA_PLATFORMTHEME=qt6ct`, `XCURSOR_THEME=yoru_cursor_theme`,
+and `XCURSOR_SIZE=24` in `hyprland/modules/env.lua`.
+`install.sh` links `cursors/yoru_cursor_theme` to `~/.local/share/icons/yoru_cursor_theme`.
+HyprCursor-aware apps use the compiled `hyprcursors/yoru_cursor_theme.hlc`; GTK and other
+XCursor clients use `cursors/`. Only the pointer shapes (`default`, `left_ptr`, `arrow`)
+are themed; other shapes inherit the default XCursor theme.
