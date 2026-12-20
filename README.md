@@ -86,6 +86,7 @@ The installer links desktop and shell configs only. Developer-tool configs (tmux
 ├── btop/          # btop.conf + themes/
 ├── fastfetch/     # config.jsonc + png/
 ├── gtk-setting/   # gtk-3.0/ + gtk-4.0/
+├── cursors/       # vendored cursor theme (XCursor + HyprCursor)
 ├── qt6ct/         # qt6ct.conf + colors/
 └── docs/          # per-module guides
 ```
