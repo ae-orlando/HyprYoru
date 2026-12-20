@@ -9,9 +9,9 @@
 
 -- https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
 
-hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
+hl.env("XCURSOR_THEME", "yoru_cursor_theme")
 hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
+hl.env("HYPRCURSOR_THEME", "yoru_cursor_theme")
 hl.env("HYPRCURSOR_SIZE", "24")
 
 -- XDG identity (portals, Chromium/Electron Wayland + screen-share).
