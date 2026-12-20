@@ -1,0 +1,4 @@
+name = Yoru Cursor
+description = Hyprland logo cursor theme (XCursor + HyprCursor)
+version = 0.1
+cursors_directory = hyprcursors
