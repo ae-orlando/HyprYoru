@@ -14,7 +14,7 @@ Icons remain `kora-pgrey`, cursor `yoru_cursor_theme 24`, font `Adwaita Sans Med
 | `gtk-setting/gtk-4.0/settings.ini` | GTK4 theme/icon/cursor/font              |
 | `gtk-setting/gtk-4.0/colors.css`   | Generated palette (matugen)              |
 | `gtk-setting/gtk-4.0/gtk.css`      | Light adw-gtk3 widgets + Matugen overlay |
-| cursors/yoru_cursor_theme          | Vendored XCursor + HyprCursor theme      |
+| cursors/yoru_cursor_theme          | Vendored full XCursor + HyprCursor theme |
 | `gtk-setting/gtk-4.0/gtk-dark.css` | Dark adw-gtk3 widgets + Matugen overlay  |
 | `qt6ct/qt6ct.conf`                 | Fusion style + `colors/matugen.conf`     |
 | `qt6ct/colors/matugen.conf`        | Generated palette (matugen)              |
@@ -39,6 +39,11 @@ gsettings set org.gnome.desktop.interface font-name 'Adwaita Sans Medium 11'
 Hyprland also sets `QT_QPA_PLATFORMTHEME=qt6ct`, `XCURSOR_THEME=yoru_cursor_theme`,
 and `XCURSOR_SIZE=24` in `hyprland/modules/env.lua`.
 `install.sh` links `cursors/yoru_cursor_theme` to `~/.local/share/icons/yoru_cursor_theme`.
-HyprCursor-aware apps use the compiled `hyprcursors/yoru_cursor_theme.hlc`; GTK and other
-XCursor clients use `cursors/`. Only the pointer shapes (`default`, `left_ptr`, `arrow`)
-are themed; other shapes inherit the default XCursor theme.
+HyprCursor-aware apps use the compiled `hyprcursors/*.hlc` set; GTK and other
+XCursor clients use `cursors/`. The theme is complete: 56 canonical shapes and
+90 aliases at 24/32/48/64/96px, covering all Hyprland `cursor-shape-v1` names,
+including animated `wait` and `progress`. The pointer (`left_ptr`, `default`,
+`arrow`) is the Hyprland logo; the remaining shapes are Yoru-colored versions
+of Bibata Modern Classic (GPL-3.0-or-later, see
+`cursors/yoru_cursor_theme/LICENSE`). The theme is built from
+`~/Dev/projects/yorucur` with `python3 src/build.py`.

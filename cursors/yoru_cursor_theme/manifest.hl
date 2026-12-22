@@ -1,4 +1,4 @@
 name = Yoru Cursor
-description = Hyprland logo cursor theme (XCursor + HyprCursor)
-version = 0.1
+description = Yoru-colored Bibata cursor theme with Hyprland logo pointer
+version = 1.0
 cursors_directory = hyprcursors
