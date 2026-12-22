@@ -48,4 +48,5 @@ pointer (`left_ptr`, `default`, `arrow`) is the Hyprland logo; the remaining
 shapes, including Bibata's SVG-only `person` and `pin`, are Yoru-colored
 versions of Bibata Modern Classic (GPL-3.0-or-later, see
 `cursors/yoru_cursor_theme/LICENSE`). The theme is built from
-`~/Dev/projects/yorucur` with `python3 src/build.py`.
+[yorucur](https://github.com/ae-orlando/yorucur) with `python3 src/build.py`;
+`cursors/yoru_cursor_theme/` holds the vendored build.

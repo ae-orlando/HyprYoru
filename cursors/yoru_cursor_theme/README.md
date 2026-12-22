@@ -25,4 +25,4 @@ Layout:
 - `hyprcursors/` - HyprCursor build (`*.hlc`) compiled from the XCursor files.
 - `manifest.hl`, `index.theme`, `cursor.theme` - theme metadata.
 
-Rebuild from the yorucur repository with `python3 src/build.py`.
+Rebuild from the [yorucur](https://github.com/ae-orlando/yorucur) repository with `python3 src/build.py`.

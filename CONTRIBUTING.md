@@ -14,7 +14,7 @@ HyprYoru is an Arch Linux + Hyprland desktop configuration with a guided install
 | -------------------- | --------------------------------------------------------------- |
 | `install.sh`, `lib/` | Installer entry point, UI, plan, and verified Gum runtime       |
 | `packages/`          | Official and AUR package manifests                              |
-| `cursors/`        | Vendored XCursor + HyprCursor theme (MIT)    |
+| `cursors/`           | Vendored XCursor + HyprCursor theme from [yorucur](https://github.com/ae-orlando/yorucur) (GPL-3.0-or-later; pointer logo MIT) |
 | `hyprland/`          | Hyprland Lua config, modules, scripts, wallpapers               |
 | `waybar/`, `rofi/`   | Bar and launcher configuration, styles, and scripts             |
 | `swaync/`            | Notification daemon config plus local backports                 |
