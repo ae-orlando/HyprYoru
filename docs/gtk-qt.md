@@ -40,10 +40,12 @@ Hyprland also sets `QT_QPA_PLATFORMTHEME=qt6ct`, `XCURSOR_THEME=yoru_cursor_them
 and `XCURSOR_SIZE=24` in `hyprland/modules/env.lua`.
 `install.sh` links `cursors/yoru_cursor_theme` to `~/.local/share/icons/yoru_cursor_theme`.
 HyprCursor-aware apps use the compiled `hyprcursors/*.hlc` set; GTK and other
-XCursor clients use `cursors/`. The theme is complete: 56 canonical shapes and
-90 aliases at 24/32/48/64/96px, covering all Hyprland `cursor-shape-v1` names,
-including animated `wait` and `progress`. The pointer (`left_ptr`, `default`,
-`arrow`) is the Hyprland logo; the remaining shapes are Yoru-colored versions
-of Bibata Modern Classic (GPL-3.0-or-later, see
+XCursor clients use `cursors/`. The theme is complete: 58 canonical shapes and
+156 aliases (214 names) at 16/20/22/24/28/32/40/48/56/64/72/80/88/96px, covering
+all Hyprland `cursor-shape-v1` names, including animated `wait` and `progress`,
+plus compatibility aliases for legacy X11 and other popular cursor themes. The
+pointer (`left_ptr`, `default`, `arrow`) is the Hyprland logo; the remaining
+shapes, including Bibata's SVG-only `person` and `pin`, are Yoru-colored
+versions of Bibata Modern Classic (GPL-3.0-or-later, see
 `cursors/yoru_cursor_theme/LICENSE`). The theme is built from
 `~/Dev/projects/yorucur` with `python3 src/build.py`.
